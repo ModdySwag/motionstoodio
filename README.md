@@ -1,5 +1,8 @@
 # motionstoodio.com
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-0E8C7C?style=flat-square)](LICENSE)
+![Platform: web](https://img.shields.io/badge/platform-web-0A7A6C?style=flat-square)
+
 The coming-soon page for **motionstoodio** — window animations for Windows 11.
 
 Single static page: `index.html` plus self-hosted Archivo and IBM Plex Mono (`fonts/`) and the
