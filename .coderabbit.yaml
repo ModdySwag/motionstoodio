@@ -2,9 +2,9 @@
 # Docs: https://docs.coderabbit.ai/reference/configuration
 # Schema: https://www.coderabbit.ai/integrations/schema.v2.json
 #
-# This repo is deliberately tiny: one static page, a deploy script and two
-# SSL checkers. The config below keeps reviews on the code that matters and
-# out of the fonts, icons and generated status files.
+# This repo is deliberately tiny: a redirect page and two SSL checkers. The
+# config below keeps reviews on the code that matters and out of the
+# generated status files.
 
 language: en-AU
 
@@ -52,13 +52,9 @@ reviews:
   path_instructions:
     - path: "index.html"
       instructions: >-
-        Single static coming-soon page: no build step, no framework and no
-        third-party requests. Flag anything that adds an external font, script,
-        analytics or tracker; the privacy claim on the page depends on it.
-        Keep the one-file structure, the inline reduced-motion path working
-        (both CSS and the JS pointer handlers) and the page usable by keyboard
-        and screen readers. Metadata changes should stay consistent between
-        <title>, meta description, og:* and the visible copy.
+        Single redirect page: sends the old GitHub Pages address to
+        https://motionstoodio.com/. Keep it one file, no external requests, and
+        the canonical URL pointed at https://motionstoodio.com/.
     - path: "ssl-check.py"
       instructions: >-
         Python 3 standard library only. Never print a credential or a token.
