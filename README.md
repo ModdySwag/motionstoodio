@@ -26,3 +26,7 @@ This repository first held a coming-soon page, then for a while described motion
 ## Licence
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+**More from Moddy:** [the whole portfolio — every project and page in one place →](https://moddys.net/portfolio/)
