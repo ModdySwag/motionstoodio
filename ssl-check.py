@@ -20,7 +20,7 @@ import urllib.request
 DOMAIN = sys.argv[1] if len(sys.argv) > 1 else "motionstoodio.com"
 WWW = "www." + DOMAIN
 MARKERS = {
-    "motionstoodio.com": "Records built to move rooms",
+    "motionstoodio.com": "STUDIO-PC",
     "moddys.net": "SPRAY IT LOUD",
 }
 # None means this domain has no marker yet: the page checks say so instead of

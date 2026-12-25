@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
 """Daily SSL watch for the two live sites.
 
-Runs ssl-check.py for each domain, writes a short human report plus a JSON summary:
-
-    C:/Users/Moddy/motionstoodio-site/ssl-status.txt
-    C:/Users/Moddy/motionstoodio-site/ssl-status.json
+Runs ssl-check.py for each domain, writes a short human report plus a JSON summary
+(ssl-status.txt and ssl-status.json) next to this script.
 
 Designed to be run by Windows Task Scheduler with pythonw.exe (no console window).
 Exit code is 0 when every site passes and no certificate is close to expiry, 1 when
